@@ -1,6 +1,6 @@
 # Migration `recipe-check-2026-11`
 
-rebuild, started 2026-11-05T07:09:33Z, updated 2026-12-01 16:47 UTC.
+rebuild, started 2026-11-05T07:09:33Z, updated 2026-12-01 17:07 UTC.
 
 done: 27
 
