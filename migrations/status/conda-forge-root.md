@@ -1,6 +1,6 @@
 # Migration `conda-forge-root`
 
-rebuild, started 2026-11-10T16:33:00Z, updated 2026-12-02 13:47 UTC.
+rebuild, started 2026-11-10T16:33:00Z, updated 2026-12-02 14:06 UTC.
 
 done: 40
 
