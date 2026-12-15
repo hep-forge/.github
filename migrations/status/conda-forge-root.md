@@ -1,8 +1,8 @@
 # Migration `conda-forge-root`
 
-rebuild, started 2026-11-10T16:33:00Z, updated 2026-12-15 02:47 UTC.
+rebuild, started 2026-11-10T16:33:00Z, updated 2026-12-15 03:05 UTC.
 
-done: 40
+done: 41
 
 | Package | State | Detail |
 |---|---|---|
@@ -13,6 +13,7 @@ done: 40
 | combiner | done |  |
 | dd4hep | done |  |
 | delphes | done |  |
+| edm4eic | done |  |
 | edm4hep | done |  |
 | eic-smear | done |  |
 | epic | done |  |
