@@ -1,12 +1,11 @@
 # Migration `macos-arm64`
 
-platform `macos-arm64`, started 2026-11-03T02:37:00Z, updated 2026-12-15 07:07 UTC.
+platform `macos-arm64`, started 2026-11-03T02:37:00Z, updated 2026-12-15 07:31 UTC.
 
-failed: 1 · done: 73 · n/a: 25
+done: 74 · n/a: 25
 
 | Package | State | Detail |
 |---|---|---|
-| edm4eic | failed | [run](https://github.com/hep-forge/edm4eic-feedstock/actions/runs/49450574987) Could NOT find CLI11 (missing: CLI11_DIR) |
 | acts | done |  |
 | afterburner | done |  |
 | apfel | done |  |
@@ -28,6 +27,7 @@ failed: 1 · done: 73 · n/a: 25
 | difftop | done |  |
 | djangoh | done |  |
 | dyturbo | done |  |
+| edm4eic | done | built; channel not refreshed yet |
 | edm4hep | done |  |
 | eic-smear | done |  |
 | emela | done |  |
