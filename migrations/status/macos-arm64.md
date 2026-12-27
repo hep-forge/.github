@@ -1,6 +1,6 @@
 # Migration `macos-arm64`
 
-platform `macos-arm64`, started 2026-11-03T02:37:00Z, updated 2026-12-27 21:23 UTC.
+platform `macos-arm64`, started 2026-11-03T02:37:00Z, updated 2026-12-27 21:43 UTC.
 
 done: 74 · n/a: 25
 
@@ -27,7 +27,7 @@ done: 74 · n/a: 25
 | difftop | done |  |
 | djangoh | done |  |
 | dyturbo | done |  |
-| edm4eic | done | built; channel not refreshed yet |
+| edm4eic | done |  |
 | edm4hep | done |  |
 | eic-smear | done |  |
 | emela | done |  |
