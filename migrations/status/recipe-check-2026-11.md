@@ -1,11 +1,12 @@
 # Migration `recipe-check-2026-11`
 
-rebuild, started 2026-11-05T07:09:33Z, updated 2026-12-29 20:04 UTC.
+rebuild, started 2026-11-05T07:09:33Z, updated 2026-12-29 20:25 UTC.
 
-done: 27
+building: 1 · done: 26
 
 | Package | State | Detail |
 |---|---|---|
+| geant | building | [run](https://github.com/hep-forge/geant-feedstock/actions/runs/52606577378) |
 | acts | done |  |
 | apfel | done |  |
 | applgrid | done |  |
@@ -18,7 +19,6 @@ done: 27
 | fastnlo | done |  |
 | framel-root | done |  |
 | g4hepem | done |  |
-| geant | done | built; channel not refreshed yet |
 | hell | done |  |
 | hellx | done |  |
 | hepmc | done |  |

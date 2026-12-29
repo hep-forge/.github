@@ -1,11 +1,12 @@
 # Migration `conda-forge-root`
 
-rebuild, started 2026-11-10T16:33:00Z, updated 2026-12-29 20:04 UTC.
+rebuild, started 2026-11-10T16:33:00Z, updated 2026-12-29 20:24 UTC.
 
-done: 41
+building: 1 · done: 40
 
 | Package | State | Detail |
 |---|---|---|
+| geant | building | moved 11.4.3, 3.21.4.5 to main 63650d9 |
 | acts | done |  |
 | afterburner | done |  |
 | apfelgrid | done |  |
@@ -22,7 +23,6 @@ done: 41
 | fastnlo | done |  |
 | g4hepem | done |  |
 | gaudi | done |  |
-| geant | done | built; channel not refreshed yet |
 | hammer | done |  |
 | hepmc | done |  |
 | hepmc-merger | done |  |
