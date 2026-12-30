@@ -1,12 +1,12 @@
 # Migration `recipe-check-2026-11`
 
-rebuild, started 2026-11-05T07:09:33Z, updated 2026-12-30 14:42 UTC.
+rebuild, started 2026-11-05T07:09:33Z, updated 2026-12-30 15:04 UTC.
 
 building: 1 · done: 26
 
 | Package | State | Detail |
 |---|---|---|
-| geant | building | [run](https://github.com/hep-forge/geant-feedstock/actions/runs/52772568176) |
+| geant | building | moved 11.4.3, 3.21.4.5 to main 63650d9 |
 | acts | done |  |
 | apfel | done |  |
 | applgrid | done |  |
